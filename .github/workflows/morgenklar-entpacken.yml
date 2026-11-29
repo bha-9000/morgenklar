@@ -12,10 +12,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      
       - name: ZIP entpacken
         run: |
           unzip -oq Morgenklar_Live_Beta.zip -d .
+          rm -f .github/workflows/daily-briefing.yml
           rm Morgenklar_Live_Beta.zip
+  
       - name: Dateien speichern
         run: |
           git config user.name 'github-actions[bot]'
