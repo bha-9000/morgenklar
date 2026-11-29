@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0a1018">
+  <meta name="description" content="Dein kurzes, KI-kuratiertes Morgenbriefing – wichtige und positive Nachrichten ohne Endlos-Feed.">
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <title>Morgenklar – Dein Morgenbriefing</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <header class="masthead">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">✳</span> morgenklar<span class="dot">.</span></div>
+      <button class="icon-button" id="reload" aria-label="Neuigkeiten aktualisieren" title="Aktualisieren">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-3 6.7M20 5v6h-6"/></svg>
+      </button>
+    </header>
+
+    <main id="content" class="content" tabindex="-1">
+      <section id="homeView">
+        <p class="eyebrow">DEIN MORGEN. DEINE PERSPEKTIVE.</p>
+        <h1>Guten Morgen<span class="accent">.</span></h1>
+        <div class="meta"><span id="dateLine">–</span><span class="mid-dot">·</span><span id="readingTime">3–5 Min. Lesezeit</span></div>
+        <section class="intro-card">
+          <div class="intro-top"><span class="sparkle">✦</span><span>DEIN TÄGLICHER ÜBERBLICK</span></div>
+          <h2>Weniger scrollen.<br><span>Mehr verstehen.</span></h2>
+          <p>Die wichtigen Entwicklungen. Was sie bedeuten. Und zwei gute Nachrichten – ohne Clickbait und Endlos-Feed.</p>
+          <div class="intro-footer"><span id="statusText">Briefing wird geladen …</span><button id="readAloud" class="text-button" type="button">◖ Vorlesen</button></div>
+        </section>
+        <div id="demoBanner" class="notice" hidden><strong>Designvorschau</strong><span>Die Texte sind Beispiele, keine aktuellen Nachrichten. Die KI-Recherche wird erst nach Einrichtung des Backends aktiviert.</span></div>
+        <div id="staleBanner" class="notice warning" hidden><strong>Keine neuen bestätigten Nachrichten</strong><span>Das letzte erfolgreiche Briefing wird angezeigt. Neue Meldungen werden nicht erfunden.</span></div>
+        <div class="section-heading"><div class="heading-title"><span class="section-glyph">▥</span><h2>Wichtig heute</h2></div><span class="section-count" id="importantCount"></span></div>
+        <div id="importantList" class="article-list"></div>
+        <div class="section-heading good-heading"><div class="heading-title"><span class="sun-icon">☀</span><h2>Gute Nachrichten</h2></div><span class="section-count" id="positiveCount"></span></div>
+        <div id="positiveList" class="article-list"></div>
+        <section class="closing"><span class="closing-icon">✦</span><div><p class="closing-label">WAS HEUTE ZÄHLT</p><p id="closingText">Wichtige Entwicklungen verstehen, den Rest des Tages bewusst gestalten.</p></div></section>
+        <p class="done"><span>✓</span> Du bist informiert. Für heute reicht das.</p>
+      </section>
+      <section id="savedView" hidden>
+        <p class="eyebrow">DEINE AUSWAHL</p><h1>Merkliste<span class="accent">.</span></h1>
+        <p class="view-sub">Später lesen, ohne neue Feeds zu öffnen.</p>
+        <div id="savedList" class="article-list"></div>
+      </section>
+      <section id="settingsView" hidden>
+        <p class="eyebrow">WENIGER IST MEHR</p><h1>Einstellungen<span class="accent">.</span></h1>
+        <p class="view-sub">Ein ruhiger Nachrichtenüberblick ohne endlose Timeline.</p>
+        <div class="settings-card"><h3>Deine Interessenschwerpunkte</h3><p>Diese Themen fließen in die serverseitigen Rechercheanweisungen ein:</p><div class="chip-row"><span class="chip">KI & Technologie</span><span class="chip">Wissenschaft</span><span class="chip">Weltraum</span><span class="chip">Deutschland & Welt</span></div></div>
+        <div class="settings-card"><h3>So funktioniert die Auswahl</h3><p>Eine KI recherchiert neue Entwicklungen, prüft Quellen und erstellt maximal fünf wichtige plus zwei positive Kurzmeldungen. Jeder Beitrag erhält überprüfbare Links. Bei fehlenden Quellen erscheint kein erfundener Ersatz.</p></div>
+        <div class="settings-card"><h3>Installieren</h3><p>Nach Veröffentlichung unter HTTPS kannst du Morgenklar in Chrome über <strong>⋮ → Zum Startbildschirm hinzufügen / App installieren</strong> auf deinem Samsung installieren.</p><button class="primary-button" id="installBtn" hidden>Auf dem Smartphone installieren</button></div>
+        <div class="settings-card"><h3>Datenschutz</h3><p>Deine Merkliste wird nur lokal auf deinem Gerät gespeichert. Ein API-Schlüssel ist niemals im Browser hinterlegt. Das generierte Briefing wird als öffentlich abrufbare Datei bereitgestellt, sofern GitHub Pages verwendet wird.</p></div>
+      </section>
+    </main>
+    <nav class="tabbar" aria-label="Hauptnavigation">
+      <button data-view="home" class="tab active" aria-current="page"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM9 8h6M9 12h6M9 16h4"/></svg><span>Briefing</span></button>
+      <button data-view="saved" class="tab"><svg viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg><span>Merkliste</span></button>
+      <button data-view="settings" class="tab"><svg viewBox="0 0 24 24"><path d="M12 3v2M12 19v2M4.2 7.3l1.7 1M18.1 15.7l1.7 1M3 12h2m14 0h2M5.9 15.7l-1.7 1M19.8 7.3l-1.7 1M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/></svg><span>Optionen</span></button>
+    </nav>
+  </div>
+  <script src="./app.js" defer></script>
+</body>
+</html>

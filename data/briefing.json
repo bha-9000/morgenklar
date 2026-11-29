@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-29",
+  "generated_at": null,
+  "demo": true,
+  "important": [
+    {"id": "preview-1", "category": "DEUTSCHLAND & WELT", "headline": "Deine wichtigsten Nachrichten – sorgfältig ausgewählt", "summary": "Die künftige KI-Redaktion vergleicht aktuelle Quellen und erklärt neue Entwicklungen in ein bis drei Sätzen. Hier werden bewusst noch keine unbestätigten aktuellen Ereignisse angezeigt.", "why_it_matters": "Du verstehst, was sich tatsächlich verändert – ohne 20 Artikel selbst lesen zu müssen.", "event_date": "", "sources": []},
+    {"id": "preview-2", "category": "KI & TECHNOLOGIE", "headline": "Relevante KI- und Wissenschaftsnews, keine Kleinstupdates", "summary": "Nur technische Durchbrüche und Entwicklungen mit echten Auswirkungen werden aufgenommen. Schlagzeilen ohne substanzielle Erkenntnisse fallen heraus.", "why_it_matters": "Weniger Hype, mehr Überblick.", "event_date": "", "sources": []}
+  ],
+  "positive": [
+    {"id": "preview-3", "category": "GUTE ENTWICKLUNG", "headline": "Zwei belegte positive Entwicklungen pro Tag", "summary": "Forschung, Medizin, Umwelt und gesellschaftliche Fortschritte – mit überprüfbaren Originalquellen und ohne Feelgood-Füllmaterial.", "why_it_matters": "Ein realistischeres Bild der Welt, nicht bloß schlechte Nachrichten.", "event_date": "", "sources": []}
+  ],
+  "closing": "Genug informiert, ohne in einem Newsfeed hängen zu bleiben."
+}
