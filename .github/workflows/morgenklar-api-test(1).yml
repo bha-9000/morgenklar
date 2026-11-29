@@ -1,0 +1,61 @@
+name: Morgenklar KI-Testlauf (manuell)
+
+# Testmodus: absichtlich kein täglicher Zeitplan.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: morgenklar-briefing
+  cancel-in-progress: false
+
+jobs:
+  generate-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Python-Abhängigkeiten installieren
+        run: python -m pip install 'openai>=2.0,<4.0'
+      - name: Redaktionelle Prüfungen und App-Syntax testen
+        run: |
+          python -m unittest discover -s tests -v
+          node --check app.js
+          node --check service-worker.js
+      - name: Aktuelles Briefing recherchieren
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: gpt-6.2-sol
+        run: python scripts/generate_briefing.py
+      - name: Nur die generierten Daten committen
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/briefing.json
+          if ! git diff --staged --quiet; then
+            git commit -m 'Daily verified briefing'
+            git push
+          fi
+      - name: Nur PWA-Dateien für GitHub Pages bereitstellen
+        run: |
+          mkdir -p _site/assets _site/data
+          cp index.html styles.css app.js service-worker.js manifest.webmanifest _site/
+          cp assets/icon* _site/assets/
+          cp data/briefing.json _site/data/
+          touch _site/.nojekyll
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: App aktualisieren
+        id: deployment
+        uses: actions/deploy-pages@v4
