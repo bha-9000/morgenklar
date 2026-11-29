@@ -1,13 +1,136 @@
 {
   "date": "2026-11-29",
-  "generated_at": null,
-  "demo": true,
+  "generated_at": "2026-11-29T11:38:03.312813+00:00",
+  "demo": false,
   "important": [
-    {"id": "preview-1", "category": "DEUTSCHLAND & WELT", "headline": "Deine wichtigsten Nachrichten – sorgfältig ausgewählt", "summary": "Die künftige KI-Redaktion vergleicht aktuelle Quellen und erklärt neue Entwicklungen in ein bis drei Sätzen. Hier werden bewusst noch keine unbestätigten aktuellen Ereignisse angezeigt.", "why_it_matters": "Du verstehst, was sich tatsächlich verändert – ohne 20 Artikel selbst lesen zu müssen.", "event_date": "", "sources": []},
-    {"id": "preview-2", "category": "KI & TECHNOLOGIE", "headline": "Relevante KI- und Wissenschaftsnews, keine Kleinstupdates", "summary": "Nur technische Durchbrüche und Entwicklungen mit echten Auswirkungen werden aufgenommen. Schlagzeilen ohne substanzielle Erkenntnisse fallen heraus.", "why_it_matters": "Weniger Hype, mehr Überblick.", "event_date": "", "sources": []}
+    {
+      "id": "2026-11-29-important-1",
+      "category": "Deutschland · Haushalt",
+      "headline": "Bundestag beschließt Bundeshaushalt mit 555,9 Milliarden Euro im Kernetat",
+      "summary": "Der Bundestag hat den Bundeshaushalt für 2027 verabschiedet. Der Kernetat sieht 31,4 Milliarden Euro mehr Ausgaben vor als im laufenden Jahr; die Etats für Verteidigung und Soziales steigen, die für Gesundheit und Entwicklungszusammenarbeit sinken. ([bundestag.de](https://www.bundestag.de/presse/hib/kurzmeldungen-1238868?utm_source=openai))",
+      "why_it_matters": "Der Beschluss legt fest, welche Aufgaben der Bund stärker finanziert und wo Ministerien mit weniger Geld auskommen müssen.",
+      "event_date": "2026-11-27",
+      "sources": [
+        {
+          "label": "Deutscher Bundestag – Bericht zum Haushaltsbeschluss",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1238868"
+        },
+        {
+          "label": "tagesschau – Die Veränderungen in den Ministeriumsetats",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/haushalt-2027-ueberblick-102.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-important-2",
+      "category": "Europa · EU-Finanzen",
+      "headline": "EU-Sondergipfel endet ohne Einigung über den langfristigen Haushalt",
+      "summary": "Die EU-Staats- und Regierungschefs einigten sich in Brüssel weder über den Umfang des nächsten langfristigen Haushalts noch über die Verteilung der Mittel. Auch die weitere Finanzierung der Ukraine blieb offen: Laut Ratspräsident António Costa unterstützten 24 Mitgliedstaaten den Vorschlag, Bulgarien allerdings nur beim nichtmilitärischen Teil. ([consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/))",
+      "why_it_matters": "Offen bleibt damit, wie viel die EU für ihre gemeinsamen Aufgaben bereitstellt und auf welche weitere Unterstützung sich die Ukraine einstellen kann.",
+      "event_date": "2026-11-27",
+      "sources": [
+        {
+          "label": "Europäischer Rat – Ergebnisse des Sondergipfels",
+          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/11/26-27/"
+        },
+        {
+          "label": "tagesschau – Vorzeitiges Ende der Haushaltsberatungen",
+          "url": "https://www.tagesschau.de/ausland/europa/eu-haushalt-vorzeitig-beendet-100.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-important-3",
+      "category": "Raumfahrt · China und Pakistan",
+      "headline": "Shenzhou 24 bringt erstmals einen ausländischen Astronauten zur Raumstation Tiangong",
+      "summary": "Das chinesische Raumschiff startete mit zwei chinesischen Raumfahrern und dem Pakistaner Muhammad Zeeshan Ali. Rund dreieinhalb Stunden später dockte es am Kernmodul der Raumstation Tiangong an. ([en.cmse.gov.cn](https://en.cmse.gov.cn/missions/shenzhou24/))",
+      "why_it_matters": "Der Flug ist die erste gemeinsame bemannte Mission Chinas mit einem anderen Land und eröffnet Pakistan Zugang zu Forschung auf der Station.",
+      "event_date": "2026-11-25",
+      "sources": [
+        {
+          "label": "China Manned Space Agency – Start und Andocken",
+          "url": "https://en.cmse.gov.cn/missions/shenzhou24/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-important-4",
+      "category": "Technologie · Halbleiter",
+      "headline": "Nvidia setzt Jensen Huang wieder als Konzernchef ein",
+      "summary": "Laut Nvidias Börsenmeldung setzte der Verwaltungsrat den Mitgründer mit sofortiger Wirkung wieder als CEO und Mitglied des Verwaltungsrats ein. Öffentlich bekannt gab Nvidia die Entscheidung am Folgetag. ([sec.gov](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm?utm_source=openai))",
+      "why_it_matters": "Die Rückkehr klärt die Führung bei einem der wichtigsten Anbieter von Chips für KI-Rechenzentren. ([lemonde.fr](https://www.lemonde.fr/en/economy/article/2026/11/24/jensen-huang-s-spectacular-comeback-at-nvidia-under-pressure-from-trump-and-markets_6787686_19.html?utm_source=openai))",
+      "event_date": "2026-11-22",
+      "sources": [
+        {
+          "label": "US-Börsenaufsicht SEC – Nvidias Meldung zum Beschluss",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
+        },
+        {
+          "label": "Nvidia – Öffentliche Bekanntgabe",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director/"
+        },
+        {
+          "label": "Le Monde – Wirtschaftliche Einordnung",
+          "url": "https://www.lemonde.fr/en/economy/article/2026/11/24/jensen-huang-s-spectacular-comeback-at-nvidia-under-pressure-from-trump-and-markets_6787686_19.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-important-5",
+      "category": "Welt · Klimapolitik",
+      "headline": "UN-Klimakonferenz COP31 endet ohne übergreifenden Beschluss",
+      "summary": "Die Verhandlungen in Antalya endeten ohne Einigung auf den vorgeschlagenen Klimapakt. Die EU und weitere Staaten lehnten den Entwurf unter anderem ab, weil er fossile Energieträger nicht ausdrücklich erwähnte. Bestehende Verpflichtungen aus früheren Konferenzen bleiben bestehen. ([apnews.com](https://apnews.com/article/f6e36c4caf13ec6fed57c9f077cbd067?utm_source=openai))",
+      "why_it_matters": "Die Konferenz hat damit keinen neuen gemeinsamen Rahmen für weitergehende Klimaschutzmaßnahmen beschlossen.",
+      "event_date": "2026-11-22",
+      "sources": [
+        {
+          "label": "Associated Press – Ausgang der Verhandlungen",
+          "url": "https://apnews.com/article/f6e36c4caf13ec6fed57c9f077cbd067"
+        },
+        {
+          "label": "Reuters – Streit um den Abschlusstext",
+          "url": "https://www.investing.com/news/commodities-news/cop31-climate-talks-close-to-final-deal-says-summit-president-5043619"
+        },
+        {
+          "label": "Britisches Unterhaus – Ergebnisübersicht",
+          "url": "https://researchbriefings.files.parliament.uk/documents/CBP-12303/CBP-12303.pdf"
+        }
+      ]
+    }
   ],
   "positive": [
-    {"id": "preview-3", "category": "GUTE ENTWICKLUNG", "headline": "Zwei belegte positive Entwicklungen pro Tag", "summary": "Forschung, Medizin, Umwelt und gesellschaftliche Fortschritte – mit überprüfbaren Originalquellen und ohne Feelgood-Füllmaterial.", "why_it_matters": "Ein realistischeres Bild der Welt, nicht bloß schlechte Nachrichten.", "event_date": "", "sources": []}
+    {
+      "id": "2026-11-29-positive-1",
+      "category": "Forschung · Arzneimittelherstellung",
+      "headline": "Tabakverwandte Pflanze produziert den Krebswirkstoff Paclitaxel",
+      "summary": "Eine in Nature Chemical Biology veröffentlichte Studie zeigt, dass eine Tabakverwandte den Wirkstoff Paclitaxel herstellen kann. Im Versuch erreichte die Konzentration rund 61 Mikrogramm je Gramm getrocknetes Pflanzenmaterial und lag damit in der Größenordnung publizierter Werte für Eibenrinde. ([nature.com](https://www.nature.com/articles/s41589-026-02376-x?utm_source=openai))",
+      "why_it_matters": "Der Machbarkeitsnachweis eröffnet einen alternativen Herstellungsweg für ein etabliertes Krebsmedikament, belegt aber noch keine wirtschaftliche Produktion. ([natureasia.com](https://www.natureasia.com/en/info/press-releases/detail/9488))",
+      "event_date": "2026-11-23",
+      "sources": [
+        {
+          "label": "Nature Chemical Biology – Originalstudie",
+          "url": "https://www.nature.com/articles/s41589-026-02376-x"
+        },
+        {
+          "label": "Nature Portfolio – Ergebnisse und Grenzen des Versuchs",
+          "url": "https://www.natureasia.com/en/info/press-releases/detail/9488"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-positive-2",
+      "category": "Medizin · Prävention",
+      "headline": "Langzeitdaten zeigen frühe Unterschiede vor Herzinfarkt und Schlaganfall",
+      "summary": "Eine in JAMA Network Open veröffentlichte Analyse von vier Kohorten mit 113.612 Menschen zeigt: Bei Personen, die später einen Herzinfarkt oder Schlaganfall erlitten, unterschieden sich die Verläufe von Blutdruck, Cholesterin und einigen Blutmarkern teils bis zu drei Jahrzehnte vor dem Ereignis. Die Studie belegt Unterschiede zwischen Gruppen, keine verlässliche Vorhersage für Einzelne. ([jamanetwork.com](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856961))",
+      "why_it_matters": "Die Ergebnisse geben der Präventionsforschung eine bessere Grundlage, um zu untersuchen, wann Risikofaktoren früher erfasst werden sollten. ([jamanetwork.com](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856961))",
+      "event_date": "2026-11-23",
+      "sources": [
+        {
+          "label": "JAMA Network Open – Originalstudie",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856961"
+        }
+      ]
+    }
   ],
-  "closing": "Genug informiert, ohne in einem Newsfeed hängen zu bleiben."
+  "closing": "Was heute zählt: Beschlüsse, offene Verhandlungen und erste Forschungsergebnisse verdienen jeweils eine eigene Einordnung."
 }
